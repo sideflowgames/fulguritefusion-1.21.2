@@ -138,6 +138,11 @@ dependencies {
     compileOnly "curse.maven:jei-238222:8548344"
     localRuntime "curse.maven:jei-238222:8548344"
 
+    // Jade 26.1.12 for NeoForge 26.1.2 (optional): the info box for the block you look at. Our providers live in
+    // compat/jade and only load when Jade is installed. localRuntime puts Jade in our own test runs only.
+    compileOnly "curse.maven:jade-324717:9156414"
+    localRuntime "curse.maven:jade-324717:9156414"
+
     // Example optional mod dependency with JEI
     // The JEI API is declared for compile time use, while the full JEI artifact is used at runtime
     // compileOnly "mezz.jei:jei-${mc_version}-common-api:${jei_version}"

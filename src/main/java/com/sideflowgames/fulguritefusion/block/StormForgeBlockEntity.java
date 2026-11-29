@@ -247,6 +247,11 @@ public class StormForgeBlockEntity extends BlockEntity implements FmHandler {
     }
 
     public void showStatus(Player player) {
+        for (Component c : statusLines()) player.sendSystemMessage(c);
+    }
+
+    // Also shown by Jade.
+    public List<Component> statusLines() {
         List<Component> lines = new ArrayList<>();
         lines.add(Component.literal(title() + ": " + (formed ? "formed" : "not formed (" + problem + ")"))
                 .withStyle(formed ? ChatFormatting.AQUA : ChatFormatting.RED));
@@ -257,7 +262,7 @@ public class StormForgeBlockEntity extends BlockEntity implements FmHandler {
             lines.add(Component.literal("These items don't make anything.").withStyle(ChatFormatting.GRAY));
         }
         lines.add(Component.literal(String.format("Stored: %,d Fm", fm)).withStyle(ChatFormatting.GRAY));
-        for (Component c : lines) player.sendSystemMessage(c);
+        return lines;
     }
 
     public void dropAll() {

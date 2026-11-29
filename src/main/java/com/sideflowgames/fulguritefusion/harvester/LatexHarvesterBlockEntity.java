@@ -372,6 +372,12 @@ public class LatexHarvesterBlockEntity extends BlockEntity implements FmHandler,
                     + "the other. The rest are Arc Casings of one tier").withStyle(ChatFormatting.YELLOW));
             return;
         }
+        player.sendSystemMessage(Component.literal(statusLine()).withStyle(ChatFormatting.AQUA));
+    }
+
+    // The built harvester's status (also shown by Jade).
+    public String statusLine() {
+        if (tier == 0) return missing.size() + " part" + (missing.size() == 1 ? "" : "s") + " missing";
         String tree;
         BlockState c = level.getBlockState(base());
         if (liveTrunk()) tree = String.format("%,d / %,d buckets left in this tree", treeLeft, treeTotal);
@@ -379,8 +385,8 @@ public class LatexHarvesterBlockEntity extends BlockEntity implements FmHandler,
         else if (c.is(ModBlocks.DRIED_RUBBER_LOG.get())) tree = "tree is dry: chop it and plant a rubber sapling";
         else tree = "no rubber tree in the middle";
         String state = tank.getSpace() < BUCKET ? " | TANK FULL" : fm < FM_PER_TICK * speed() ? " | needs power" : "";
-        player.sendSystemMessage(Component.literal(String.format("Latex: %d / %d buckets | %s | %,d Fm | %dx speed%s",
-                tank.getFluidAmount() / BUCKET, CAPACITY / BUCKET, tree, fm, speed(), state)).withStyle(ChatFormatting.AQUA));
+        return String.format("Latex: %d / %d buckets | %s | %,d Fm | %dx speed%s",
+                tank.getFluidAmount() / BUCKET, CAPACITY / BUCKET, tree, fm, speed(), state);
     }
 
     private void drawPreview(ServerLevel server) {

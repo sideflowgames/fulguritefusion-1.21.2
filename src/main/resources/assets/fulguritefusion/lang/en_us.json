@@ -580,5 +580,6 @@
   "item.fulguritefusion.looting_card_1": "Looting Card I",
   "item.fulguritefusion.looting_card_2": "Looting Card II",
   "item.fulguritefusion.looting_card_3": "Looting Card III",
-  "key.category.fulguritefusion.fulguritefusion": "Fulgurite Fusion"
+  "key.category.fulguritefusion.fulguritefusion": "Fulgurite Fusion",
+  "config.jade.plugin_fulguritefusion.info": "Fulgurite Fusion machine info"
 }

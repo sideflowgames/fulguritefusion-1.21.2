@@ -28,6 +28,11 @@ public class SkyCollectorBlockEntity extends BlockEntity {
     private int progress;
     private String status = "";
 
+    // What it is doing right now (also shown by Jade).
+    public String status() {
+        return status;
+    }
+
     private final ItemStackHandler store = new ItemStackHandler(9) {
         @Override
         protected void onContentsChanged(int slot) {

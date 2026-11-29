@@ -430,6 +430,16 @@ public class MachineControllerBlockEntity extends BlockEntity implements FmHandl
         return MAX_FM;
     }
 
+    // Shown by Jade under the status: progress on the current item, and the latex tank if it has one.
+    public java.util.List<String> extraLines() {
+        java.util.List<String> lines = new java.util.ArrayList<>();
+        if (tier == 0) return lines;
+        int need = MachineTier.ticksPerItem(type, tier);
+        if (progress > 0 && need > 0) lines.add("Progress: " + (progress * 100 / need) + "%");
+        if (type.usesLatex()) lines.add(String.format("Latex: %,d / %,d mB", latex.getFluidAmount(), LATEX_CAPACITY));
+        return lines;
+    }
+
     public String statusText() {
         if (tier == 0) return getBlockState().getBlock().getName().getString() + ": not built";
         return getBlockState().getBlock().getName().getString() + ": " + MachineTier.NAMES[tier] + " (tier " + tier + ") | "

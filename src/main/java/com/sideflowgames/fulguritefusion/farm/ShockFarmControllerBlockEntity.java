@@ -631,6 +631,11 @@ public class ShockFarmControllerBlockEntity extends BlockEntity implements FmHan
 
     public void status(Player player) {
         if (level instanceof ServerLevel server && tier == 0) checkStructure();
+        player.sendSystemMessage(statusLine());
+    }
+
+    // Also shown by Jade.
+    public Component statusLine() {
         Component line;
         if (tier == 0) {
             line = Component.literal("Shock Farm not formed: " + problem).withStyle(ChatFormatting.RED);
@@ -640,7 +645,7 @@ public class ShockFarmControllerBlockEntity extends BlockEntity implements FmHan
             line = Component.literal("Shock Farm " + size + " | " + fm + " / " + CAPACITY + " Fm" + extra)
                     .withStyle(lastNote.isEmpty() ? ChatFormatting.AQUA : ChatFormatting.GOLD);
         }
-        player.sendSystemMessage(line);
+        return line;
     }
 
     // ---------- power ----------
