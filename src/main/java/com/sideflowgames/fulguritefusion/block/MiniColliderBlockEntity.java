@@ -51,6 +51,8 @@ public class MiniColliderBlockEntity extends ColliderCoreBlockEntity implements 
         int ticks = Config.COLLIDER_RELEASE_TICKS.get();
         pendingFm += amount;
         releaseRate = Math.max(1, (amount + ticks - 1) / ticks);
+        com.sideflowgames.fulguritefusion.ModAdvancements.awardNear(level, worldPosition, 32,
+                com.sideflowgames.fulguritefusion.ModAdvancements.PARTICLE_ACCELERATED);
     }
 
     @Override

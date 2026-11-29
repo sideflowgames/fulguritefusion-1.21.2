@@ -430,6 +430,10 @@ public class FusionColliderBlockEntity extends BlockEntity {
         for (net.minecraft.server.level.ServerPlayer p : watchers) {
             for (Pairing r : results) com.sideflowgames.fulguritefusion.pairing.PairingDiscoveries.discover(p, r.id());
             for (Pairing r : pairsIn) com.sideflowgames.fulguritefusion.pairing.PairingDiscoveries.discover(p, r.id());
+            if (fm > 0) com.sideflowgames.fulguritefusion.ModAdvancements.award(p, com.sideflowgames.fulguritefusion.ModAdvancements.FIRST_FUSION);
+            if (results.stream().anyMatch(r -> r.tier() == Tier.CATASTROPHIC)) {
+                com.sideflowgames.fulguritefusion.ModAdvancements.award(p, com.sideflowgames.fulguritefusion.ModAdvancements.CATASTROPHE);
+            }
         }
 
         StringBuilder tierText = new StringBuilder(" (");

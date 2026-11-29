@@ -1,0 +1,28 @@
+{
+  "parent": "fulguritefusion:insulated_wire",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "fulguritefusion:storm_battery"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "fulguritefusion:storm_battery"
+    },
+    "title": "Hoarding Lightning",
+    "description": "Get a Storm Battery. Save some zap for later.",
+    "frame": "task"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

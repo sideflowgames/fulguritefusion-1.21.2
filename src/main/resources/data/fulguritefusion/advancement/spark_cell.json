@@ -1,0 +1,28 @@
+{
+  "parent": "fulguritefusion:root",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "fulguritefusion:spark_cell"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "fulguritefusion:spark_cell"
+    },
+    "title": "Batteries Not Included",
+    "description": "Charge a Spark Cell. Tiny jar, big opinions.",
+    "frame": "task"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

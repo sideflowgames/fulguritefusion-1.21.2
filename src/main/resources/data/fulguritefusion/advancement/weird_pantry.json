@@ -1,0 +1,41 @@
+{
+  "parent": "fulguritefusion:particle_accelerated",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "fulguritefusion:aurora_dust",
+              "fulguritefusion:sunmote",
+              "fulguritefusion:abyssal_nacre",
+              "fulguritefusion:soul_frost",
+              "fulguritefusion:echo_resin",
+              "fulguritefusion:gale_core",
+              "fulguritefusion:stormwing_plume",
+              "fulguritefusion:null_scale",
+              "fulguritefusion:lumen_gel",
+              "fulguritefusion:cinder_heart",
+              "fulguritefusion:wither_ash",
+              "fulguritefusion:struck_spore"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "fulguritefusion:aurora_dust"
+    },
+    "title": "Weird Pantry",
+    "description": "Find an exotic material. Do not eat it.",
+    "frame": "task"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

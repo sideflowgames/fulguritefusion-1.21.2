@@ -1,0 +1,39 @@
+{
+  "parent": "fulguritefusion:fusion_fuel",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "fulguritefusion:stormforged_helmet",
+              "fulguritefusion:stormforged_chestplate",
+              "fulguritefusion:stormforged_leggings",
+              "fulguritefusion:stormforged_boots",
+              "fulguritefusion:storm_blade",
+              "fulguritefusion:storm_spear",
+              "fulguritefusion:stormforged_pickaxe",
+              "fulguritefusion:stormforged_axe",
+              "fulguritefusion:stormforged_shovel",
+              "fulguritefusion:stormforged_hoe"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "fulguritefusion:stormforged_helmet"
+    },
+    "title": "Forged in Thunder",
+    "description": "Forge any Stormforged gear in the Storm Forge.",
+    "frame": "task"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

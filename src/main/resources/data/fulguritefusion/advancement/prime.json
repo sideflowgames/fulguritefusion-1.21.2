@@ -1,0 +1,39 @@
+{
+  "parent": "fulguritefusion:stormforged",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "fulguritefusion:prime_helmet",
+              "fulguritefusion:prime_chestplate",
+              "fulguritefusion:prime_leggings",
+              "fulguritefusion:prime_boots",
+              "fulguritefusion:prime_blade",
+              "fulguritefusion:prime_spear",
+              "fulguritefusion:prime_pickaxe",
+              "fulguritefusion:prime_axe",
+              "fulguritefusion:prime_shovel",
+              "fulguritefusion:prime_hoe"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "fulguritefusion:prime_blade"
+    },
+    "title": "Prime Time",
+    "description": "Forge any Prime gear. Very shiny. Very expensive.",
+    "frame": "task"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

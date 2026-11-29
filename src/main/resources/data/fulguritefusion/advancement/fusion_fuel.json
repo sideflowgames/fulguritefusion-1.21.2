@@ -1,0 +1,28 @@
+{
+  "parent": "fulguritefusion:weird_pantry",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "fulguritefusion:fusion_fuel"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "fulguritefusion:fusion_fuel"
+    },
+    "title": "Capsule Collection",
+    "description": "Pair two materials into Fusion Fuel. Shake well before use.",
+    "frame": "task"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

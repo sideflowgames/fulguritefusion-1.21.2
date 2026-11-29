@@ -1,0 +1,22 @@
+{
+  "parent": "fulguritefusion:first_fusion",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "fulguritefusion:fusion_fuel"
+    },
+    "title": "Please Don't Melt the Ring",
+    "description": "Live through a Catastrophic pairing. Mostly.",
+    "frame": "task",
+    "hidden": true
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

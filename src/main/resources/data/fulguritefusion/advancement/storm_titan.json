@@ -1,0 +1,32 @@
+{
+  "parent": "fulguritefusion:titan_trials",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "fulguritefusion:storm_titan"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "fulguritefusion:storm_sigil"
+    },
+    "title": "The Bigger They Are",
+    "description": "Defeat the Storm Titan.",
+    "frame": "goal"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

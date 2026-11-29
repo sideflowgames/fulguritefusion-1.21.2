@@ -1,0 +1,28 @@
+{
+  "parent": "fulguritefusion:root",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "fulguritefusion:copper_sheet"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "fulguritefusion:copper_sheet"
+    },
+    "title": "Hot Off the Press",
+    "description": "Press a Copper Sheet. Flat is the new shiny.",
+    "frame": "task"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "parent": "fulguritefusion:fusion_fuel",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "fulguritefusion:fusion_collider"
+    },
+    "title": "It's Fine, It's Fusion",
+    "description": "Burn fuel in the Fusion Reactor. Everything is fine.",
+    "frame": "goal"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

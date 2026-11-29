@@ -1,0 +1,28 @@
+{
+  "parent": "fulguritefusion:copper_sheet",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "fulguritefusion:malleable_rubber"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "fulguritefusion:malleable_rubber"
+    },
+    "title": "Squish Approved",
+    "description": "Make Malleable Rubber. Boing.",
+    "frame": "task"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "parent": "fulguritefusion:root",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "fulguritefusion:stormwing_egg"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "fulguritefusion:stormwing_egg"
+    },
+    "title": "Eggstremely Charged",
+    "description": "Find a Stormwing Egg. Good luck with that.",
+    "frame": "task"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

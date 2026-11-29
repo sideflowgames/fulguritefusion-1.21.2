@@ -1,0 +1,24 @@
+{
+  "parent": "fulguritefusion:storm_titan",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "fulguritefusion:stormreach"
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "fulguritefusion:reinforced_fulgurite"
+    },
+    "title": "Tourist Season",
+    "description": "Step into the Stormreach. Pack a lightning rod.",
+    "frame": "task"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

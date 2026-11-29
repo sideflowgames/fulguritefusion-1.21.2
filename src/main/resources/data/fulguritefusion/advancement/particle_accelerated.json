@@ -1,0 +1,21 @@
+{
+  "parent": "fulguritefusion:spark_cell",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "fulguritefusion:mini_collider"
+    },
+    "title": "Round and Round It Goes",
+    "description": "Watch two Spark Cells collide in a Mini Collider. Science!",
+    "frame": "task"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

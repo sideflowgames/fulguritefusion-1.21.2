@@ -1,0 +1,28 @@
+{
+  "parent": "fulguritefusion:malleable_rubber",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "fulguritefusion:insulated_wire"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "fulguritefusion:insulated_wire"
+    },
+    "title": "Safety Third",
+    "description": "Insulate a wire. Raw wire was getting spicy.",
+    "frame": "task"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

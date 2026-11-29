@@ -1,0 +1,37 @@
+{
+  "parent": "fulguritefusion:stormreach",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "fulguritefusion:titan_prime_helmet"
+          },
+          {
+            "items": "fulguritefusion:titan_prime_chestplate"
+          },
+          {
+            "items": "fulguritefusion:titan_prime_leggings"
+          },
+          {
+            "items": "fulguritefusion:titan_prime_boots"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "fulguritefusion:titan_prime_chestplate"
+    },
+    "title": "Absolutely Overdressed",
+    "description": "Wear... well, carry a full set of Titan Prime armor.",
+    "frame": "challenge"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

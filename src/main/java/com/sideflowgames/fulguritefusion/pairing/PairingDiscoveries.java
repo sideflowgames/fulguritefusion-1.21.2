@@ -73,6 +73,9 @@ public final class PairingDiscoveries {
         updated.add(resultId);
         player.setData(DISCOVERED, updated);
         sync(player);
+        if (updated.size() >= Pairings.all().size()) {
+            com.sideflowgames.fulguritefusion.ModAdvancements.award(player, com.sideflowgames.fulguritefusion.ModAdvancements.ALL_PAIRINGS);
+        }
         return true;
     }
 

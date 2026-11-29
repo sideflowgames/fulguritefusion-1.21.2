@@ -1,0 +1,24 @@
+{
+  "parent": "fulguritefusion:stormforged",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "fulguritefusion:titan_trials"
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "fulguritefusion:storm_sigil"
+    },
+    "title": "You Rang?",
+    "description": "Enter the Titan Trials. Someone big is home.",
+    "frame": "task"
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

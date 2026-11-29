@@ -1,0 +1,30 @@
+{
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "fulguritefusion:fulgurite_shard"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "fulguritefusion:fulgurite_shard"
+    },
+    "title": "Fulgurite Fusion",
+    "description": "Pick up a Fulgurite Shard. Lightning got here first.",
+    "frame": "task",
+    "background": "fulguritefusion:block/reinforced_fulgurite",
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "parent": "fulguritefusion:weird_pantry",
+  "criteria": {
+    "aurora_dust": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "fulguritefusion:aurora_dust"
+          }
+        ]
+      }
+    },
+    "sunmote": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "fulguritefusion:sunmote"
+          }
+        ]
+      }
+    },
+    "abyssal_nacre": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "fulguritefusion:abyssal_nacre"
+          }
+        ]
+      }
+    },
+    "soul_frost": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "fulguritefusion:soul_frost"
+          }
+        ]
+      }
+    },
+    "echo_resin": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "fulguritefusion:echo_resin"
+          }
+        ]
+      }
+    },
+    "gale_core": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "fulguritefusion:gale_core"
+          }
+        ]
+      }
+    },
+    "stormwing_plume": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "fulguritefusion:stormwing_plume"
+          }
+        ]
+      }
+    },
+    "null_scale": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "fulguritefusion:null_scale"
+          }
+        ]
+      }
+    },
+    "lumen_gel": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "fulguritefusion:lumen_gel"
+          }
+        ]
+      }
+    },
+    "cinder_heart": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "fulguritefusion:cinder_heart"
+          }
+        ]
+      }
+    },
+    "wither_ash": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "fulguritefusion:wither_ash"
+          }
+        ]
+      }
+    },
+    "struck_spore": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "fulguritefusion:struck_spore"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "fulguritefusion:struck_spore"
+    },
+    "title": "The Whole Spice Rack",
+    "description": "Collect all 12 exotic materials. Your chest is now a hazard.",
+    "frame": "challenge"
+  },
+  "requirements": [
+    [
+      "aurora_dust"
+    ],
+    [
+      "sunmote"
+    ],
+    [
+      "abyssal_nacre"
+    ],
+    [
+      "soul_frost"
+    ],
+    [
+      "echo_resin"
+    ],
+    [
+      "gale_core"
+    ],
+    [
+      "stormwing_plume"
+    ],
+    [
+      "null_scale"
+    ],
+    [
+      "lumen_gel"
+    ],
+    [
+      "cinder_heart"
+    ],
+    [
+      "wither_ash"
+    ],
+    [
+      "struck_spore"
+    ]
+  ]
+}

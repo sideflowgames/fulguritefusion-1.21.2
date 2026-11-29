@@ -1,0 +1,22 @@
+{
+  "parent": "fulguritefusion:first_fusion",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "fulguritefusion:fusion_fuel"
+    },
+    "title": "Gotta Fuse 'Em All",
+    "description": "Discover all 78 pairings. Yes, even the bad ones.",
+    "frame": "challenge",
+    "hidden": true
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}
