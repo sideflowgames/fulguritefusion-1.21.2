@@ -417,8 +417,19 @@ public class FusionColliderBlockEntity extends BlockEntity {
             if (p.blockPosition().closerThan(worldPosition, 64)
                     || (consolePos != null && p.blockPosition().closerThan(consolePos, 32))) watchers.add(p);
         }
+        // The pairings that went in count too (a Wild pairing rolls into another result), so recipe viewers can
+        // show which material pairs this player has tried.
+        List<Pairing> pairsIn = new ArrayList<>();
+        if (a.capsule() == null && b.capsule() == null && a.raw() >= 0 && b.raw() >= 0) pairsIn.add(Pairings.of(a.raw(), b.raw()));
+        for (ItemStack s : carried) {
+            if (s.getItem() instanceof FusionFuelItem) {
+                Pairing in = FusionFuelItem.pairing(s);
+                if (in != null) pairsIn.add(in);
+            }
+        }
         for (net.minecraft.server.level.ServerPlayer p : watchers) {
             for (Pairing r : results) com.sideflowgames.fulguritefusion.pairing.PairingDiscoveries.discover(p, r.id());
+            for (Pairing r : pairsIn) com.sideflowgames.fulguritefusion.pairing.PairingDiscoveries.discover(p, r.id());
         }
 
         StringBuilder tierText = new StringBuilder(" (");

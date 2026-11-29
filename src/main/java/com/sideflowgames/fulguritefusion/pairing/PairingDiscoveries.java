@@ -54,6 +54,13 @@ public final class PairingDiscoveries {
         return CLIENT_KNOWN.contains(resultId);
     }
 
+    // Recipe viewers (JEI/EMI) listen here to show newly discovered pairings. Runs on the client thread.
+    private static final List<Runnable> CLIENT_LISTENERS = new ArrayList<>();
+
+    public static void onClientChange(Runnable listener) {
+        CLIENT_LISTENERS.add(listener);
+    }
+
     public static boolean knows(Player player, int resultId) {
         return player.getData(DISCOVERED).contains(resultId);
     }
@@ -97,6 +104,7 @@ public final class PairingDiscoveries {
                 (payload, context) -> context.enqueueWork(() -> {
                     CLIENT_KNOWN.clear();
                     CLIENT_KNOWN.addAll(payload.ids());
+                    for (Runnable listener : CLIENT_LISTENERS) listener.run();
                 }));
     }
 

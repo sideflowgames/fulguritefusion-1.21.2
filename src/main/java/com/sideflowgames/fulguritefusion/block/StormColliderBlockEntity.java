@@ -68,6 +68,11 @@ public class StormColliderBlockEntity extends ColliderCoreBlockEntity implements
             new Recipe(ModItems.SPARK_CELL::get, () -> Items.REDSTONE_BLOCK, ModItems.CHARGED_SPARK_CELL::get),
             new Recipe(ModItems.CHARGED_SPARK_CELL::get, ModItems.ARC_CORE::get, ModItems.OVERCHARGED_SPARK_CELL::get));
 
+    // The crafting pairs as {a, b, result}, for recipe viewers (JEI/EMI).
+    public static List<Item[]> craftingPairs() {
+        return RECIPES.stream().map(r -> new Item[]{r.a().get(), r.b().get(), r.result().get()}).toList();
+    }
+
     private int fm;
     private ItemStack carriedA = ItemStack.EMPTY; // materials riding the cells in flight
     private ItemStack carriedB = ItemStack.EMPTY;
